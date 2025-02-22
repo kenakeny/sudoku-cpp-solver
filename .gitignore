@@ -1,0 +1,11 @@
+﻿build/
+bin/
+*.exe
+*.o
+*.obj
+*.pdb
+.vs/
+x64/
+Debug/
+Release/
+.DS_Store
