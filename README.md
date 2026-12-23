@@ -2,6 +2,10 @@
 
 A fast, zero-dependency C++20 Sudoku solver, unique-solution puzzle generator, hint engine, and interactive CLI game.
 
+## Preview
+
+![SudokuCpp Solver CLI Demo](docs/screenshots/cli-demo.png)
+
 ## Features
 
 - **Bitmask Board Engine** (`include/board.hpp`, `src/board.cpp`): 9x9 board tracking row, column, and 3x3 box constraints with `uint16_t[9]` bitmasks, strict validation, parsing from 81-char strings (`0` or `.`) or multi-line files, candidate lookup, and Unicode/ASCII box-drawing pretty-printing.
@@ -74,3 +78,7 @@ g++ -std=c++20 -O2 -Wall -Wextra -Iinclude src/board.cpp src/solver.cpp src/gene
 # Run benchmark (4 built-in puzzles including Arto Inkala 2012 + N generated puzzles)
 ./sudoku.exe bench --count 5
 ```
+
+## License
+
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
